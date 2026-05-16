@@ -1,154 +1,270 @@
-# Team Task Management Web Application
+# TeamFlow — Team Task Management Web Application
 
-Production-ready full-stack team task management app with JWT authentication, project membership, task Kanban workflows, RBAC, analytics, PostgreSQL, Prisma, tests, and Railway deployment configuration.
+A modern full-stack collaborative task management platform built for teams to efficiently manage projects, assign tasks, track progress, and monitor productivity in real time.
 
-## Tech Stack
+The application is inspired by tools like Trello and Asana and includes secure authentication, role-based access control, Kanban workflows, analytics dashboards, and production-ready deployment on Railway.
 
-- Frontend: Next.js 14 App Router, TypeScript, Tailwind CSS, dnd-kit, Recharts
-- Backend: Node.js, Express, TypeScript
-- Database: PostgreSQL
-- ORM: Prisma
-- Authentication: JWT access tokens with refresh-token architecture prepared
-- Security: Helmet, CORS allowlist, rate limiting, request sanitization, validation, audit logging
-- Tests: Jest + Supertest for backend, Vitest + Testing Library + MSW for frontend
-- Deployment: Railway monorepo with separate frontend and backend services
+---
 
-## Repository Structure
+## 🌐 Live Application
 
-```text
+🔗 Live URL: https://teamflow-ethara.up.railway.app
+
+---
+
+# 🚀 Project Overview
+
+TeamFlow helps teams collaborate effectively by allowing users to:
+
+- Create and manage projects
+- Invite team members
+- Assign and track tasks
+- Organize workflows using Kanban boards
+- Monitor task progress and overdue items
+- View analytics and productivity dashboards
+- Manage permissions using role-based access control
+
+The platform is designed with scalability, clean architecture, and production deployment practices in mind.
+
+---
+
+# ✨ Features
+
+## 🔐 Authentication & Security
+- User Signup & Login
+- JWT-based Authentication
+- Password Hashing using bcrypt
+- Protected Routes
+- Role-Based Access Control (RBAC)
+- Secure API Validation
+- Helmet Security Middleware
+- Rate Limiting & Request Sanitization
+
+---
+
+## 📁 Project Management
+- Create Projects
+- Update/Delete Projects
+- Add or Remove Members
+- Admin & Member Roles
+- Team Collaboration Support
+
+---
+
+## ✅ Task Management
+- Create & Assign Tasks
+- Task Priorities (Low, Medium, High)
+- Task Status Tracking
+- Kanban Drag-and-Drop Workflow
+- Due Dates & Overdue Alerts
+- Task Filtering & Search
+
+---
+
+## 📊 Dashboard & Analytics
+- Total Tasks Overview
+- Tasks by Status
+- Tasks Per User
+- Overdue Task Monitoring
+- Interactive Charts & Insights
+
+---
+
+## 🧪 Testing & Production Readiness
+- Backend Unit & Integration Testing
+- Frontend Component Testing
+- Production-Ready Architecture
+- Railway Deployment Configuration
+- Clean API Structure
+- Scalable Codebase
+
+---
+
+# 🛠 Tech Stack
+
+## Frontend
+- :contentReference[oaicite:0]{index=0} 14 App Router
+- TypeScript
+- Tailwind CSS
+- dnd-kit
+- Recharts
+- Axios
+
+## Backend
+- :contentReference[oaicite:1]{index=1}
+- Express.js
+- TypeScript
+- JWT Authentication
+- Zod Validation
+
+## Database & ORM
+- :contentReference[oaicite:2]{index=2}
+- :contentReference[oaicite:3]{index=3}
+
+## Deployment
+- :contentReference[oaicite:4]{index=4}
+
+---
+
+# 📂 Repository Structure
+
+```bash
 .
-|-- backend
-|   |-- prisma
-|   |   |-- schema.prisma
-|   |   |-- seed.ts
-|   |   `-- ERD.md
-|   |-- src
-|   |   |-- config
-|   |   |-- controllers
-|   |   |-- middleware
-|   |   |-- rbac
-|   |   |-- routes
-|   |   |-- types
-|   |   |-- utils
-|   |   |-- validators
-|   |   |-- app.ts
-|   |   `-- server.ts
-|   |-- tests
-|   |-- .env.example
-|   |-- Procfile
-|   |-- railway.json
-|   |-- package.json
-|   `-- tsconfig.json
-|-- frontend
-|   |-- src
-|   |   |-- app
-|   |   |-- components
-|   |   |-- context
-|   |   |-- hooks
-|   |   |-- lib
-|   |   |-- services
-|   |   |-- test
-|   |   |-- types
-|   |   `-- middleware.ts
-|   |-- .env.example
-|   |-- Procfile
-|   |-- railway.json
-|   |-- package.json
-|   `-- tsconfig.json
-`-- docs
-    |-- API.md
-    `-- DEPLOYMENT.md
+├── backend
+│   ├── prisma
+│   │   ├── schema.prisma
+│   │   ├── seed.ts
+│   │   └── ERD.md
+│   ├── src
+│   │   ├── config
+│   │   ├── controllers
+│   │   ├── middleware
+│   │   ├── rbac
+│   │   ├── routes
+│   │   ├── services
+│   │   ├── types
+│   │   ├── utils
+│   │   ├── validators
+│   │   ├── app.ts
+│   │   └── server.ts
+│   ├── tests
+│   ├── package.json
+│   └── tsconfig.json
+│
+├── frontend
+│   ├── src
+│   │   ├── app
+│   │   ├── components
+│   │   ├── context
+│   │   ├── hooks
+│   │   ├── lib
+│   │   ├── services
+│   │   ├── test
+│   │   ├── types
+│   │   └── middleware.ts
+│   ├── package.json
+│   └── tsconfig.json
+│
+└── docs
+    ├── API.md
+    └── DEPLOYMENT.md
 ```
 
-## Features
+---
 
-- Signup, login, current-user auth
-- Password hashing with bcrypt
-- JWT access token generation
-- Project CRUD
-- Project member management
-- Admin/member RBAC
-- Task CRUD, assignment, status updates
-- Kanban task board with drag and drop
-- Search, filtering, pagination-ready APIs
-- Dashboard analytics with charts
-- Overdue task alerts
-- Audit logging structure
-- Production CORS and security headers
+# 🔑 Demo Credentials
 
-## Local Setup
+Use the following credentials to explore the application:
 
-Prerequisites:
+## 👨‍💼 Admin Account
+```txt
+Email: admin@teamflow.dev
+Password: Password123!
+```
+
+## 👥 Member Accounts
+```txt
+Email: member.one@teamflow.dev
+Password: Password123!
+```
+
+```txt
+Email: member.two@teamflow.dev
+Password: Password123!
+```
+
+---
+
+# ⚙️ Local Setup
+
+## Prerequisites
 
 - Node.js 20+
 - npm
 - PostgreSQL 14+
 
-Backend:
+---
+
+## Backend Setup
 
 ```bash
 cd backend
 npm install
 cp .env.example .env
-npm run prisma:generate
-npm run prisma:migrate -- --name init
+
+npx prisma generate
+npx prisma migrate dev --name init
 npm run db:seed
+
 npm run dev
 ```
 
-Frontend:
+Backend runs on:
+
+```txt
+http://localhost:5000
+```
+
+Health Check:
+
+```txt
+http://localhost:5000/api/health
+```
+
+---
+
+## Frontend Setup
 
 ```bash
 cd frontend
 npm install
 cp .env.example .env.local
+
 npm run dev
 ```
 
-Local URLs:
+Frontend runs on:
 
-- Frontend: http://localhost:3000
-- Backend: http://localhost:5000
-- Health check: http://localhost:5000/api/health
+```txt
+http://localhost:3000
+```
 
-## Environment Variables
+---
 
-Backend:
+# 🔐 Environment Variables
 
-```bash
+## Backend
+
+```env
 NODE_ENV=production
 PORT=5000
+
 DATABASE_URL=postgresql://...
-JWT_SECRET=use-a-long-random-secret-at-least-32-chars
+
+JWT_SECRET=your-secret-key
 JWT_EXPIRES_IN=7d
-JWT_REFRESH_SECRET=use-another-long-random-secret-at-least-32-chars
+
+JWT_REFRESH_SECRET=your-refresh-secret
 JWT_REFRESH_EXPIRES_IN=30d
-CLIENT_URL=https://your-frontend-service.up.railway.app
-CORS_ORIGINS=https://your-frontend-service.up.railway.app
+
+CLIENT_URL=https://your-frontend-url
+CORS_ORIGINS=https://your-frontend-url
 ```
 
-Frontend:
+---
 
-```bash
-NEXT_PUBLIC_API_URL=https://your-backend-service.up.railway.app/api
-NEXT_PUBLIC_APP_URL=https://your-frontend-service.up.railway.app
+## Frontend
+
+```env
+NEXT_PUBLIC_API_URL=https://your-backend-url/api
+NEXT_PUBLIC_APP_URL=https://your-frontend-url
 ```
 
-## Demo Credentials
+---
 
-The seed script creates:
+# 🧪 Available Scripts
 
-```text
-Admin: admin@teamflow.dev
-Members:
-- member.one@teamflow.dev
-- member.two@teamflow.dev
-Password for all seeded users: Password123!
-```
-
-## Scripts
-
-Backend:
+## Backend
 
 ```bash
 npm run dev
@@ -161,7 +277,9 @@ npm run test
 npm run typecheck
 ```
 
-Frontend:
+---
+
+## Frontend
 
 ```bash
 npm run dev
@@ -173,30 +291,46 @@ npm run typecheck
 npm run lint
 ```
 
-## Railway Deployment
+---
 
-This is a monorepo. Deploy two Railway services from the same GitHub repo:
+# 🚂 Railway Deployment
 
-1. Backend service with root directory `backend`
-2. Frontend service with root directory `frontend`
-3. PostgreSQL database service
+The application is deployed using :contentReference[oaicite:5]{index=5} with:
 
-Railway config files are included:
+- Separate Frontend Service
+- Separate Backend Service
+- PostgreSQL Database Service
 
-- `backend/railway.json`
-- `frontend/railway.json`
-- `backend/Procfile`
-- `frontend/Procfile`
+Deployment configuration files included:
 
-Detailed deployment steps are in [docs/DEPLOYMENT.md](docs/DEPLOYMENT.md).
+```txt
+backend/railway.json
+frontend/railway.json
+backend/Procfile
+frontend/Procfile
+```
 
-## API Documentation
+Detailed deployment guide available in:
 
-See [docs/API.md](docs/API.md).
+```txt
+docs/DEPLOYMENT.md
+```
 
-## Production Checks
+---
 
-Before deploying:
+# 📘 API Documentation
+
+Complete API documentation is available in:
+
+```txt
+docs/API.md
+```
+
+---
+
+# ✅ Production Checks
+
+Before deployment:
 
 ```bash
 cd backend
@@ -204,20 +338,78 @@ npm install
 npm run test
 npm run typecheck
 npm run build
-```
 
-```bash
-cd frontend
+cd ../frontend
 npm install
 npm run test
 npm run typecheck
 npm run build
 ```
 
-## Troubleshooting
+---
 
-- If CORS fails, verify backend `CORS_ORIGINS` exactly matches the frontend public URL.
-- If Prisma cannot connect, verify Railway injected `DATABASE_URL` into the backend service.
-- If migrations do not run, check backend deploy logs for `npm run prisma:deploy`.
-- If frontend cannot call the API, verify `NEXT_PUBLIC_API_URL` includes `/api`.
-- If Next fails to bind the port, verify Railway uses `npm run start:railway`.
+# 🛠 Troubleshooting
+
+### Prisma Connection Issues
+Ensure Railway has injected:
+
+```env
+DATABASE_URL
+```
+
+---
+
+### CORS Errors
+Verify:
+
+```env
+CORS_ORIGINS
+```
+
+matches the frontend URL exactly.
+
+---
+
+### Frontend Cannot Reach API
+Ensure:
+
+```env
+NEXT_PUBLIC_API_URL
+```
+
+includes `/api`.
+
+---
+
+### Railway Port Binding Issues
+Ensure frontend uses:
+
+```bash
+npm run start:railway
+```
+
+---
+
+# 📌 Future Improvements
+
+- Real-time collaboration with Socket.io
+- File attachments
+- Notifications system
+- Activity logs
+- Email reminders
+- Dark mode
+- User profile management
+
+---
+
+# 👨‍💻 Author
+
+Developed as a full-stack production-ready assignment project demonstrating:
+
+- Full-stack development
+- Authentication & Security
+- REST API Design
+- Database Modeling
+- RBAC Authorization
+- Deployment & DevOps
+- Scalable Application Architecture
